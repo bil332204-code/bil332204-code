@@ -1,11 +1,21 @@
 [
  {
+  "name": "AI_ESE_PROJECT",
+  "description": null,
+  "url": "https://github.com/bil332204-code/AI_ESE_PROJECT",
+  "stars": 0,
+  "forks": 0,
+  "pushed_at": "2026-12-08T13:45:36Z",
+  "language": null,
+  "language_color": null
+ },
+ {
   "name": "bil332204-code",
   "description": "My GitHub profile and project portfolio",
   "url": "https://github.com/bil332204-code/bil332204-code",
   "stars": 1,
   "forks": 0,
-  "pushed_at": "2026-12-07T09:48:17Z",
+  "pushed_at": "2026-12-08T11:50:55Z",
   "language": "Python",
   "language_color": "#3572A5"
  },
